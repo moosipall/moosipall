@@ -1,4 +1,3 @@
 
 🟢🌙 = online/offtab ⛔ = afk no response
-
-main interests right now are mcsr, hp and thg
+pony [hoard](https://github.com/maIfoy)
